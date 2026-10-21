@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008892",
+  "source": "openneuro",
+  "source_id": "ds008892",
+  "title": "CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS",
+  "authors": {
+    "Keren Shi": {},
+    "Xue Yuan": {},
+    "Xu Liu": {},
+    "Ruiting Dai": {},
+    "Na Li": {},
+    "Yunfa Fu": {},
+    "Ning Jiang": {},
+    "Jiayuan He": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008892.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.11.1",
+  "recording_modality": [
+    "eeg",
+    "nirs"
+  ],
+  "datatypes": [
+    "eeg",
+    "nirs"
+  ]
+}
