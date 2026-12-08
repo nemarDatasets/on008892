@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008892",
-  "source": "openneuro",
-  "source_id": "ds008892",
+  "pipeline_stage": "validated",
   "title": "CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Keren Shi": {},
     "Xue Yuan": {},
@@ -14,23 +14,64 @@
     "Ning Jiang": {},
     "Jiayuan He": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008892.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.11.1",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg",
     "nirs"
   ],
-  "datatypes": [
-    "eeg",
-    "nirs"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.51 GB (1527 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".md",
+    ".mp3",
+    ".nirs",
+    ".set",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "CuBiAAD is a cue-masked bimodal auditory attention dataset combining EEG and functional near-infrared spectroscopy (fNIRS) recordings during speech listening. It includes 32-channel EEG from 30 participants and continuous 24-source, 16-detector fNIRS recordings from 10 participants, along with stimulus audio and preprocessed EEG derivatives. Data are organized in BIDS, with EEG split into per-trial sessions and fNIRS stored as SNIRF files.",
+  "methods_description": "EEG was recorded with 32 electrodes in a 10-20 placement at a 500 Hz sampling rate, with 69-second speech stimuli. fNIRS was recorded with 24 sources, 16 detectors, and 150 raw amplitude channels at three wavelengths. Original HOMER2 .nirs files were converted to SNIRF, and EEGLAB .set/.fdt files were renamed into BIDS with the signal samples preserved byte-for-byte.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "auditory attention"
+    },
+    {
+      "term": "speech"
+    },
+    {
+      "term": "bimodal"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "60d09b5556f6c24519f5e53081c1192f7db4a543114d47dee4728066bbe1419d"
 }
