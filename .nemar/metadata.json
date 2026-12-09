@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008892",
-  "source": "openneuro",
-  "source_id": "ds008892",
+  "pipeline_stage": "validated",
   "title": "CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Keren Shi": {},
     "Xue Yuan": {},
@@ -14,23 +14,71 @@
     "Ning Jiang": {},
     "Jiayuan He": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008892.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.11.1",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg",
     "nirs"
   ],
-  "datatypes": [
-    "eeg",
-    "nirs"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.51 GB (1527 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".md",
+    ".mp3",
+    ".nirs",
+    ".set",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "CuBiAAD is a cue-masked bimodal auditory attention dataset combining EEG and fNIRS recordings during speech listening tasks. EEG (32 electrodes, 500 Hz) was recorded from 30 participants and fNIRS (24 sources, 16 detectors, 150 channels, three wavelengths) from 10 additional participants. The dataset is organized in BIDS and includes stimulus audio files and preprocessed EEG derivatives.",
+  "methods_description": "EEG was recorded with 32 electrodes in a 10-20 placement at 500 Hz, using 69-second speech stimuli. fNIRS data were acquired as continuous HOMER2 recordings with 24 sources, 16 detectors and three wavelengths, and were converted to SNIRF. EEGLAB multi-epoch files were split into separate BIDS sessions, one epoch per event table.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "auditory attention"
+    },
+    {
+      "term": "speech"
+    },
+    {
+      "term": "bimodal"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "60d09b5556f6c24519f5e53081c1192f7db4a543114d47dee4728066bbe1419d"
 }
