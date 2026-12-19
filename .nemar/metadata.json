@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS",
+  "description": "CuBiAAD is a cue-masked bimodal auditory attention dataset combining EEG and fNIRS recordings during speech listening. EEG (32 electrodes, 500 Hz) is provided for 30 participants and fNIRS (24 sources, 16 detectors, three wavelengths, SNIRF format) for 10 additional participants. The release also contains preprocessed EEG derivatives, stimulus audio files (69-second speech stimuli), and event tables.",
+  "methods_description": "EEG was recorded with 32 electrodes in a 10-20 placement at a 500 Hz sampling rate, with 50 Hz power-line frequency. EEGLAB multi-epoch recordings were split into BIDS sessions, one epoch per event table. fNIRS was recorded with 24 sources, 16 detectors, 150 raw amplitude channels and three wavelengths. The HOMER2 .nirs files were converted to one continuous SNIRF run per participant.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,45 +16,6 @@
     "Ning Jiang": {},
     "Jiayuan He": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds008892.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008892",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008892",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg",
-    "nirs"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "4.51 GB (1527 files)"
-  ],
-  "formats": [
-    ".fdt",
-    ".json",
-    ".md",
-    ".mp3",
-    ".nirs",
-    ".set",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "CuBiAAD is a cue-masked bimodal auditory attention dataset combining EEG and fNIRS recordings during speech listening tasks. EEG (32 electrodes, 500 Hz) was recorded from 30 participants and fNIRS (24 sources, 16 detectors, 150 channels, three wavelengths) from 10 additional participants. The dataset is organized in BIDS and includes stimulus audio files and preprocessed EEG derivatives.",
-  "methods_description": "EEG was recorded with 32 electrodes in a 10-20 placement at 500 Hz, using 69-second speech stimuli. fNIRS data were acquired as continuous HOMER2 recordings with 24 sources, 16 detectors and three wavelengths, and were converted to SNIRF. EEGLAB multi-epoch files were split into separate BIDS sessions, one epoch per event table.",
   "keywords": [
     {
       "term": "EEG"
@@ -80,5 +43,42 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
-  "source_hash": "60d09b5556f6c24519f5e53081c1192f7db4a543114d47dee4728066bbe1419d"
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008892.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg",
+    "nirs"
+  ],
+  "sizes": [
+    "4.51 GB (1527 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".md",
+    ".mp3",
+    ".nirs",
+    ".set",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "395c690efb953a3e838e314ac198c524fd2010bf7c681cf71a9790fdded0b090"
 }
