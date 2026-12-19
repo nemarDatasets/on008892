@@ -399,8 +399,8 @@ The BIDS `onset` values are derived from the EEGLAB event-marker latencies relat
 Install `numpy`, `scipy`, and `h5py`. First convert the EEG dataset, then append the HOMER2 fNIRS recordings:
 
 ```bash
-python "新建文本文档 (2).py" "C:/Users/fengjunkai/Desktop/CuBiAAD" "C:/Users/fengjunkai/Desktop/CuBiAAD_BIDS"
-python "新建文本文档 (2).py" "C:/Users/fengjunkai/Desktop/CuBiAAD" "C:/Users/fengjunkai/Desktop/CuBiAAD_BIDS" --append-nirs-source "C:/Users/fengjunkai/Desktop/新建文件夹 (7)"
+python "新建文本文档 (2).py" "C:/Users/<user>/Desktop/CuBiAAD" "C:/Users/<user>/Desktop/CuBiAAD_BIDS"
+python "新建文本文档 (2).py" "C:/Users/<user>/Desktop/CuBiAAD" "C:/Users/<user>/Desktop/CuBiAAD_BIDS" --append-nirs-source "C:/Users/<user>/Desktop/新建文件夹 (7)"
 ```
 
 The original database is read-only during conversion; output is written to a separate directory.
