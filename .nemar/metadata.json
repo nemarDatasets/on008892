@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008892",
-  "source": "openneuro",
-  "source_id": "ds008892",
+  "pipeline_stage": "validated",
   "title": "CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Keren Shi": {},
     "Xue Yuan": {},
@@ -14,23 +14,64 @@
     "Ning Jiang": {},
     "Jiayuan He": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008892.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008892",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.11.1",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg",
     "nirs"
   ],
-  "datatypes": [
-    "eeg",
-    "nirs"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.51 GB (1527 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".md",
+    ".mp3",
+    ".nirs",
+    ".set",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "CuBiAAD is a cue-masked bimodal auditory attention dataset combining EEG and fNIRS recordings during speech listening tasks. EEG (32 electrodes, 500 Hz) is provided for 30 participants and fNIRS (24 sources, 16 detectors, three wavelengths) for 10 further participants. The release includes stimulus audio files, preprocessed EEG derivatives, event tables, and conversion notes for the BIDS and SNIRF formats.",
+  "methods_description": "EEG was recorded with 32 electrodes in a 10-20 placement at a 500 Hz sampling rate, using 69-second speech stimuli. fNIRS data were acquired as continuous recordings with 24 sources, 16 detectors, 150 raw amplitude channels and three wavelengths, and converted from HOMER2 .nirs files to SNIRF. EEGLAB .set files were split into sessions, one epoch per event table.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "auditory attention"
+    },
+    {
+      "term": "speech"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "bimodal"
+    }
+  ],
+  "source_hash": "395c690efb953a3e838e314ac198c524fd2010bf7c681cf71a9790fdded0b090"
 }
