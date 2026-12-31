@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS",
-  "description": "CuBiAAD is a cue-masked bimodal auditory attention dataset combining EEG and fNIRS recordings. It includes 32-channel EEG from 30 participants and continuous fNIRS (SNIRF) from 10 participants, recorded during attention to 69-second speech stimuli. The dataset also provides stimulus audio files, preprocessed EEG derivatives, and the original HOMER2 .nirs source data.",
-  "methods_description": "EEG was recorded with 32 electrodes in a 10-20 placement at a 500 Hz sampling rate (50 Hz power-line frequency), with 12 sessions per participant. fNIRS was recorded with 24 sources, 16 detectors, 150 raw amplitude channels and three wavelengths, and was converted from HOMER2 .nirs files to SNIRF. Participants listened to 69-second speech stimuli.",
+  "description": "CuBiAAD is a cue-masked bimodal auditory attention dataset combining EEG and fNIRS recordings during speech listening tasks. EEG (32 electrodes, 500 Hz) was recorded from 30 participants and fNIRS (24 sources, 16 detectors, three wavelengths) from 10 additional participants, with 69-second speech stimuli. The dataset is organized in BIDS and includes preprocessed EEG derivatives, stimulus audio files, and original HOMER2 .nirs sources.",
+  "methods_description": "EEG was recorded with 32 electrodes in a 10-20 placement at 500 Hz with a 50 Hz power-line frequency. fNIRS was recorded as continuous HOMER2 recordings with 150 raw amplitude channels, 24 sources, 16 detectors and three wavelengths, and converted to SNIRF. Participants listened to 69-second speech stimuli across 12 sessions or epochs.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -33,15 +33,17 @@
       "term": "SNIRF"
     },
     {
-      "term": "bimodal"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds008892.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
     {
       "identifier": "https://github.com/nemarDatasets/on008892",
       "identifier_type": "URL",
@@ -51,6 +53,11 @@
       "identifier": "https://nemar.org/dataset/on008892",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008892.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -60,11 +67,12 @@
     "nirs"
   ],
   "sizes": [
-    "4.65 GB (2245 files)"
+    "3.44 GB (1493 files)"
   ],
   "formats": [
     ".fdt",
     ".json",
+    ".jsonl",
     ".md",
     ".mp3",
     ".nirs",
@@ -73,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "38c0ed3028a08f7af7e4c3f89373aa1f6ec65e4245e9f080b4b0e55f96ce3bf2"
+  "source_hash": "2b4bee26f714f1a1399e79d7504f742368f38625edbf54d1ba81f786ae1f6baa"
 }
