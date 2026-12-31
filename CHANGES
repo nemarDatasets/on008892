@@ -1,2 +1,6 @@
+1.0.1 2026-12-30 NEMAR
+  - NEMAR version. Text fields written anew; signals unchanged.
+  - The ten device files in sourcedata/nirs-native/ are not part of the NEMAR copy; the recordings are there as .nirs and .snirf.
+  - The entry below is the version of the source, OpenNeuro ds008892.
 1.0.0 2026-10-21
   - Auditory attention decoding

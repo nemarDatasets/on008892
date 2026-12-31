@@ -1,5 +1,6 @@
 {
     "Name": "CuBiAAD: A cue-masked bimodal auditory attention dataset based on EEG and fNIRS",
+    "Version": "1.0.1",
     "BIDSVersion": "1.11.1",
     "DatasetType": "raw",
     "Authors": [

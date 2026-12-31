@@ -4,7 +4,7 @@
 
 The BIDS raw dataset includes EEG for `sub-01` through `sub-30` and fNIRS for `sub-31` through `sub-40`. The participant table uses demographics reported in Table 1 of the accompanying paper. EEG recordings from one multi-epoch EEGLAB `.set` file were split into separate BIDS sessions, one epoch per matching event table.
 
-The fNIRS runs were converted from the HOMER2 `.nirs` files supplied in `新建文件夹 (7)`. Each participant has one continuous BIDS SNIRF run with all original samples, 150 raw amplitude channels, 24 sources, 16 detectors, and three wavelengths. The three unlabeled HOMER2 stimulus columns are retained as `condition_1` through `condition_3`. The older NIRSPARK binary files from the original database remain unchanged under `sourcedata/nirs-native/` and were not used to generate the SNIRF files.
+The fNIRS runs were converted from the HOMER2 `.nirs` files supplied in `新建文件夹 (7)`. Each participant has one continuous BIDS SNIRF run with all original samples, 150 raw amplitude channels, 24 sources, 16 detectors, and three wavelengths. The three unlabeled HOMER2 stimulus columns are retained as `condition_1` through `condition_3`. The older NIRSPARK binary files from the original database were not used to generate the SNIRF files. They are in the maker's own format and are not part of the NEMAR copy. The fNIRS recordings of these ten participants are there as `.nirs` files under `sourcedata/homer2-nirs/` and as `.snirf` files.
 
 Available preprocessed EEG is in `derivatives/cubiaad-preproc/`; the separate original `derivatives/preproc/` subset is retained independently. Stimulus audio files are in `stimuli/audio/`.
 
