@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008892-blue)](https://doi.org/10.82901/nemar.on008892)
+
 # CuBiAAD (BIDS EEG and fNIRS)
 
 ## Included data
